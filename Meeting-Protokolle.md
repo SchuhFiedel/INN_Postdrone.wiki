@@ -2,7 +2,7 @@
 
 ## Anwesend:
         Alexander Mense
-        Dominic Payha - if19b076 - Dominopl
+        Dominik Payha - if19b076 - Dominopl
         Rene Sorger - if19b097 - rene12188
         Raphael Steindl - if19b150 - Raphiiee
         Maximiliano Zulli - if19b183 -  SchuhFiedel
