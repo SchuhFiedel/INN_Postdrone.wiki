@@ -22,7 +22,7 @@ https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-2gb-devkit#i
 * https://www.bluedot.space/products/bma400/
 ### Chassis
 * https://www.amazon.de/Martian-Kohlefaser-Quadcopter-Distribution-Battery/dp/B07FXHY2KJ/ref=sr_1_26?adgrpid=66407189650&dchild=1&gclid=EAIaIQobChMI386rjoDX7AIVFNZ3Ch0oJwc-EAAYASAAEgL1JPD_BwE&hvadid=352567972044&hvdev=c&hvlocphy=1000997&hvnetw=g&hvqmt=e&hvrand=5994156715688712790&hvtargid=kwd-300618474123&hydadcr=25272_1767416&keywords=drohnen%2Bbausatz&qid=1603878269&sr=8-26&tag=googhydr08-21&th=1
-https://www.amazon.de/-/en/Dilwe-Drone-Frame-Integrated-Quadcopter/dp/B07N67KQTD/ref=pd_sbs_21_45?_encoding=UTF8&pd_rd_i=B07N67KQTD&pd_rd_r=7371fc5f-7c20-4917-962b-b946dd8ca9d0&pd_rd_w=jqdrX&pd_rd_wg=FmR3H&pf_rd_p=17269923-e95e-42b2-b8e1-f208b58f5815&pf_rd_r=68WFPF2SFBC00DC98F2R&psc=1&refRID=68WFPF2SFBC00DC98F2R
+* https://www.amazon.de/-/en/Dilwe-Drone-Frame-Integrated-Quadcopter/dp/B07N67KQTD/ref=pd_sbs_21_45?_encoding=UTF8&pd_rd_i=B07N67KQTD&pd_rd_r=7371fc5f-7c20-4917-962b-b946dd8ca9d0&pd_rd_w=jqdrX&pd_rd_wg=FmR3H&pf_rd_p=17269923-e95e-42b2-b8e1-f208b58f5815&pf_rd_r=68WFPF2SFBC00DC98F2R&psc=1&refRID=68WFPF2SFBC00DC98F2R
 
 * https://www.amazon.com/DJI-E305-2312E-Motor-960kv/dp/B072MBMCZN
 * https://www.amazon.de/-/en/Replacement-Batteries-Conversion-Compatible-Quadcopter/dp/B07WRBX2Q7/ref=pd_sbs_21_5/260-4112571-6124446?_encoding=UTF8&pd_rd_i=B07WRCD989&pd_rd_r=eaecc881-f4bd-4b1b-bcc7-605d0107be6c&pd_rd_w=w29Vh&pd_rd_wg=Oci7F&pf_rd_p=17269923-e95e-42b2-b8e1-f208b58f5815&pf_rd_r=2Y6AQ1HJ5KR77W5C93QH&psc=1&refRID=2Y6AQ1HJ5KR77W5C93QH
