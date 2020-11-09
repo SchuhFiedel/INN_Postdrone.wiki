@@ -11,7 +11,7 @@
 
 
 ## Aufgabengebiete:
-* 
+* Arbeitspakete definieren
 
 
 ## Nächstes Meeting: 
