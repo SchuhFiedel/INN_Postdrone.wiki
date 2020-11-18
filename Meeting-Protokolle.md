@@ -14,6 +14,7 @@
 * Use Case definieren
 * Beschreibung suchen vom Pixhawk
 * Überlegung von nächsten Schritten
+* Abholen der Kamaras
 
 
 ## Nächstes Meeting: 
