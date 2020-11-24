@@ -39,3 +39,7 @@ https://github.com/dusty-nv/jetson-inference/
 FHTW - ENERGY BASE
 ca. 5 km luftlinie
 drohne müsste 30km/h fliegen um innerhalb von 10 minuten dort zu sein
+
+### Grundinformationen zu Drohnen
+http://www.faszination-drohne.de/index.php/fpv-racer/der-flugcontroller-flight-controller <br>
+https://fpvracing.ch/de/content/7-grundsatzliche-funktion-quadrocopter-multicopter <br>
