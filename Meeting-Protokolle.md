@@ -1,4 +1,27 @@
 
+# Meeting am 25.11.2020
+
+## Anwesend:
+        Alexander Mense
+        Dominik Payha - if19b076 - Dominopl
+        Rene Sorger - if19b097 - rene12188
+        Raphael Steindl - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 -  SchuhFiedel
+        Robert Stickler -  if19b098 - RobertStickler
+
+
+## Aufgabengebiete:
+* Abholen der Kamaras und Netzteil
+* Wie steuert man die Drohne über den Flugcontroller mit Jetson und/oder Steuern mit Computer
+* Sicher Fliegen, Collision Detection, Waypoints, Sicherheit der Software definieren im Use Case
+* Offene Aufgaben definieren & Zeitplan definieren
+
+
+## Nächstes Meeting: 
+10.12.2020 um 14:30
+
+
+***
 # Meeting am 18.11.2020
 
 ## Anwesend:
