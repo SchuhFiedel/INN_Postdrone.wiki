@@ -14,7 +14,7 @@
 * Abholen der Kamaras und Netzteil
 * Wie steuert man die Drohne über den Flugcontroller mit Jetson und/oder Steuern mit Computer
 * Sicher Fliegen, Collision Detection, Waypoints, Sicherheit der Software definieren im Use Case
-* Offene Aufgaben definieren & Zeitplan definieren
+* Offene Aufgaben & Zeitplan definieren
 
 
 ## Nächstes Meeting: 
