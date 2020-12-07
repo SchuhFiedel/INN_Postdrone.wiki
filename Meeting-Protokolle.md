@@ -3,11 +3,11 @@
 
 ## Anwesend:
         Alexander Mense
-        Dominik Payha - if19b076 - Dominopl
-        Rene Sorger - if19b097 - rene12188
-        Raphael Steindl - if19b150 - Raphiiee
-        Maximiliano Zulli - if19b183 -  SchuhFiedel
-        Robert Stickler -  if19b098 - RobertStickler
+        Dominik Payha     - if19b076 - Dominopl
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 - SchuhFiedel
+        Robert Stickler   - if19b098 - RobertStickler
 
 
 ## Aufgabengebiete:
@@ -26,11 +26,11 @@
 
 ## Anwesend:
         Alexander Mense
-        Dominik Payha - if19b076 - Dominopl
-        Rene Sorger - if19b097 - rene12188
-        Raphael Steindl - if19b150 - Raphiiee
-        Maximiliano Zulli - if19b183 -  SchuhFiedel
-        Robert Stickler -  if19b098 - RobertStickler
+        Dominik Payha     - if19b076 - Dominopl
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 - SchuhFiedel
+        Robert Stickler   - if19b098 - RobertStickler
 
 
 ## Aufgabengebiete:
@@ -69,11 +69,11 @@
 
 ## Anwesend:
         Alexander Mense
-        Dominik Payha - if19b076 - Dominopl
-        Rene Sorger - if19b097 - rene12188
-        Raphael Steindl - if19b150 - Raphiiee
-        Maximiliano Zulli - if19b183 -  SchuhFiedel
-        Robert Stickler -  if19b098 - RobertStickler
+        Dominik Payha     - if19b076 - Dominopl
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 - SchuhFiedel
+        Robert Stickler   - if19b098 - RobertStickler
 
 
 ## Aufgabengebiete:
@@ -94,11 +94,11 @@
 
 ## Anwesend:
         Alexander Mense
-        Dominik Payha - if19b076 - Dominopl
-        Rene Sorger - if19b097 - rene12188
-        Raphael Steindl - if19b150 - Raphiiee
-        Maximiliano Zulli - if19b183 -  SchuhFiedel
-        Robert Stickler -  if19b098 - RobertStickler
+        Dominik Payha     - if19b076 - Dominopl
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 - SchuhFiedel
+        Robert Stickler   - if19b098 - RobertStickler
  
 ## Projektentwicklung: 
 * Alle 14 Tage neues Meeting
