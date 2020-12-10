@@ -5,5 +5,4 @@ Welcome to the INN_Postdrone wiki! <br >
 * [Use Case](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Use-Case)
 * [Pixhawk Manual](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Pixhawk-Manual)
 * [Jetson Nano](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Jetson-Nano)
-* [Pixhawk](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Pixhawk)
 * [Flugcontroller](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Flugcontroller)
