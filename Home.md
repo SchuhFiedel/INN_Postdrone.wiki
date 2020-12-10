@@ -4,3 +4,6 @@ Welcome to the INN_Postdrone wiki! <br >
 * [Meeting Protokolle](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Meeting-Protokolle)
 * [Use Case](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Use-Case)
 * [Pixhawk Manual](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Pixhawk-Manual)
+* [Jetson Nano](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Jetson-Nano)
+* [Pixhawk](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Jetson-Nano)
+* [Flugcontroller](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Jetson-Nano)
