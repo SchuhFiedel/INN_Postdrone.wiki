@@ -6,3 +6,4 @@
 * https://ardupilot.org/copter/docs/common-pixhawk-wiring-and-quick-start.html
 * https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-009%20Pixhawk%20Connector%20Standard.pdf
 * https://docs.px4.io/master/en/assembly/quick_start_pixhawk.html
+* https://george-hawkins.github.io/arf-drone/docs/pixhawk-setup
