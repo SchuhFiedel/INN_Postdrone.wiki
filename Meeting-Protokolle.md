@@ -11,11 +11,15 @@
 
 
 ## Aufgabengebiete:
-* 
+* Parallele Aufgaben / Grundsätzliche Konzepte überlegen
+* Überlegen wie man Bilderkennungs AI ädnern kann (auf höhe)
+* Collosion Detection Grundsätzlich überlegen
+* Identifizieren von Aufgaben die man schon machen kann
+* Abholen der Teile
 
 
 ## Nächstes Meeting: 
-.12.2020 um :
+21.12.2020 um 12:30
 
 
 ***
