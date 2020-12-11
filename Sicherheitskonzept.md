@@ -13,7 +13,7 @@ Oder gewollt, wenn sie startet und landet.
 Beim Starten und Landen befindet sich die Drohne nicht in der erwünschten Flughöhe. Daher muss geprüft werden, ob der Start- bzw. Landevorgang durchgeführt werden kann. 
 -       Die Wetterbedingungen müssen von dem Team geprüft werden.
         Sind die Windgeschwindigkeiten zu hoch, darf die Drohne zum Beispiel nicht gestartet werden.
--	Ob sich Hindernisse in der Flugbahn befinden, sollte die Drohne selbst prüfen. 
+-Ob sich Hindernisse in der Flugbahn befinden, sollte die Drohne selbst prüfen. 
         Es ist wichtig den Bereich unter der Drohne zu prüfen, beim Landevorgang. Ebenso sollte der Bereich über der Drohne beim Startvorgang geprüft 
         werden (entweder vom Team oder von der Drohne)
 
