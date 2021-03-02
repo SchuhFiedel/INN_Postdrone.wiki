@@ -14,11 +14,18 @@
 * Arbeitspakete überarbeiten
 * Drohnen-Kontakt kontaktieren
 * Dieses Semster konzentration: Auf den Zusammenbau und die Software
+* Hinderniserkennung 
+* Navigation mit Vision
+* Simulation
 * Welche Sensoren brauchen wir sonst noch so
+
+## Ziel für dieses Semster:
+* Proof of Konzept
+* Testen vom Ausweichmechanismus mittels Baum
 
 
 ## Nächstes Meeting: 
-12.03.2021 um 13:00
+16.03.2021 um 10:00
 
 
 ***
