@@ -1,7 +1,4 @@
 # Use Case Drohnen
-## Offene Fragen
-Funktionen des Flight Controllers <br>
-Reagiert er auf Schieflage(stabilisierung)
 
 ## Use Cases
 Drohe muss sicher fliegen<br>
