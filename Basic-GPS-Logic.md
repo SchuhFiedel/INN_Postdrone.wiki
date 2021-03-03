@@ -1,0 +1,1 @@
+The Basic GPS Direction Logic allows the Drone the Plot the Course from its current position to the target Position
