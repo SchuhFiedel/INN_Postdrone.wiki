@@ -1,2 +1,2 @@
 - How to get information of python script in c#
-https://betterprogramming.pub/running-python-script-from-c-and-working-with-the-results-843e68d230e5
+- https://mikalikes.men/use-python-with-unity-3d-the-definitive-guide/
