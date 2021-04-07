@@ -1,4 +1,30 @@
 
+# Meeting am 07.04.2021
+
+## Anwesend:
+        Alexander Mense
+        Dominik Payha     - if19b076 - Dominopl
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 - SchuhFiedel
+        Robert Stickler   - if19b098 - RobertStickler
+
+
+## Aufgabengebiete:
+* Arbeitspakete abarbeiten (Bau, Simulation, Hinderniserkennung)
+* Checken ob wir ein Stromversorgungskabel haben (von der Mitte der Bodenplatte zum Akku)
+* Checken ob alle Teile da sind
+* Checken welche Teile wir brauchen 
+
+## Erkentnis: 
+* Jetson Nano ist ein Crosscompile Board
+
+
+## Nächstes Meeting: 
+21.04.2021 um 14:00
+
+
+***
 # Meeting am 16.03.2021
 
 ## Anwesend:
