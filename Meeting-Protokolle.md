@@ -1,4 +1,21 @@
 
+# Meeting am 21.04.2021
+
+## Anwesend:
+        Alexander Mense
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Robert Stickler   - if19b098 - RobertStickler
+
+
+## Aufgabengebiete:
+* 
+
+## Nächstes Meeting: 
+xx.xx.2021 um xx:00
+
+
+***
 # Meeting am 07.04.2021
 
 ## Anwesend:
