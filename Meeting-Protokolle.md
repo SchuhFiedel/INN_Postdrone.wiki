@@ -9,10 +9,14 @@
 
 
 ## Aufgabengebiete:
-* 
+* Neue Teile beim Empfang abholen
+* ESC -> PixHawk von der mitte bis zum Ende anstecken [Motor connect to PixHawk](https://ardupilot.org/copter/docs/connect-escs-and-motors.html)
+* Jetson mitn Flightcontroller verbinden
+* Falls der Jetson Nano nicht funktioniert => up squared Pro Pentium 08/64 mit Intel RealSense Depth Camera D435i
+* Kamera anschauen
 
 ## Nächstes Meeting: 
-xx.xx.2021 um xx:00
+05.05.2021 um 14:15
 
 
 ***
