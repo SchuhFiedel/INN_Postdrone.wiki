@@ -13,5 +13,9 @@
 
 - https://de.mathworks.com/help/supportpkg/jetsoncpu/ref/jetson-pixhawk-interface-example.html
 
-## Connect JN2P
+## Connect JN2P maybe helpful
 - http://brisbaneroboticsclub.id.au/connect-nvidia-nano-to-pixhawk/
+- https://www.reddit.com/r/JetsonNano/comments/e54qlz/connecting_a_pixhawk_248_to_jetson_nano_trouble/
+- https://lamhung81-2.gitbook.io/github-basic-tutorial/working-in-jetson-nano
+- https://doodlelabs.com/wp-content/uploads/QGroundControl-and-Pixhawk-Advanced-Setup-v01020.pdf
+- 
