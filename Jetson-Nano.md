@@ -12,3 +12,6 @@
 - Link zu Nivida Youtube Tutorial mit Setup Instruktionen: https://www.youtube.com/watch?v=bcM5AQSAzUY&t=997s&ab_channel=
 
 - https://de.mathworks.com/help/supportpkg/jetsoncpu/ref/jetson-pixhawk-interface-example.html
+
+## Connect JN2P
+- http://brisbaneroboticsclub.id.au/connect-nvidia-nano-to-pixhawk/
