@@ -1,4 +1,28 @@
+# Meeting am 05.05.2021
 
+## Anwesend:
+        Alexander Mense
+        Dominik Payha     - if19b076 - Dominopl
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 - SchuhFiedel
+        Robert Stickler   - if19b098 - RobertStickler
+
+## Wissen
+* QGroundControl ist Manulle Steuerung funktioniert mit dem MAV Protokoll
+* Jetson gibt dem Pixhawk die Steuerung über Pixhawk; Jetson wertet die Kamera aus => Entscheidung welche Richtung?; Hinderniss erkennen und ausweichen
+
+## Aufgabengebiete:
+* Kamera Objekt Erkennnung
+* Jetson Mavlink Steuerung
+* Bilderkennung 
+* Simulation
+
+## Nächstes Meeting: 
+19.05.2021 um 14:30
+
+
+***
 # Meeting am 21.04.2021
 
 ## Anwesend:
