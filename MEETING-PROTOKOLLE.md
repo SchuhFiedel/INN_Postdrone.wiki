@@ -1,3 +1,27 @@
+# Meeting am 19.05.2021
+
+## Anwesend:
+        Alexander Mense
+        Dominik Payha     - if19b076 - Dominopl
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 - SchuhFiedel
+        Robert Stickler   - if19b098 - RobertStickler
+
+
+## Aufgabengebiete:
+* Kamera Objekt Erkennnung
+* Jetson Mavlink Steuerung
+* Bilderkennung 
+* Simulation
+* Kontroller Abholen
+* Kollisions Behandlung
+
+## Nächstes Meeting: 
+01.06.2021 um 09:30
+
+
+***
 # Meeting am 05.05.2021
 
 ## Anwesend:
