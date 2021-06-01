@@ -1,3 +1,30 @@
+
+# Meeting am 01.06.2021
+
+## Anwesend:
+        Alexander Mense
+        Dominik Payha     - if19b076 - Dominopl
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 - SchuhFiedel
+        Robert Stickler   - if19b098 - RobertStickler
+
+
+## Aufgabengebiete:
+* Drohne Konfigurieren
+* Jetson Mavlink Steuerung
+* Bilderkennung 
+* Simulation (Hoch und Runter fliegen)
+* Kontroller + WLAN Modul Abholen
+* Kollisions Behandlung
+* Radar Mense schicken
+
+## Nächstes Meeting: 
+16.06.2021 um 13:00
+
+
+***
+
 # Meeting am 19.05.2021
 
 ## Anwesend:
