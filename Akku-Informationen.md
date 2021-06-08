@@ -1,5 +1,3 @@
-# Vorhandene Akkus
-
 ## 1. ZOP Power 70C 4000mAh 14.8V
 Vollgeladen: ~16.8V | Entladen: ~12.8V
 
