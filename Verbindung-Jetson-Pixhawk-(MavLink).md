@@ -1,0 +1,12 @@
+* https://de.mathworks.com/help/supportpkg/jetsoncpu/ref/jetson-pixhawk-interface-example.html
+* http://brisbaneroboticsclub.id.au/connect-nvidia-nano-to-pixhawk/
+* https://www.jetsonhacks.com/2019/05/07/jetson-nano-realsense-tracking-camera/
+* https://forums.developer.nvidia.com/t/serial-console-setup-parameters/73073
+* https://www.jetsonhacks.com/2019/10/10/jetson-nano-uart/
+* https://github.com/ShubraChowdhury/Robotics-And-NVIDIA-Jetson/blob/master/JetsonnanoPixhawk.pdf
+* https://github.com/ShubraChowdhury/Robotics-And-NVIDIA-Jetson
+* https://ardupilot.org/mavproxy/
+* https://www.jetsonhacks.com/2019/04/10/jetson-nano-use-more-power/
+* https://forums.developer.nvidia.com/t/how-to-connect-jetson-nano-to-pixhawk/80189
+* https://forums.developer.nvidia.com/t/jetson-nano-on-quadcopter/111306
+* https://github.com/mavlink/MAVSDK-Python/issues/189
