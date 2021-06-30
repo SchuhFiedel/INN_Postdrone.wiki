@@ -10,5 +10,5 @@ The Direction Logic consists of:
 * GPS Direction Logic
 * A Data Reader Class
 [Link to Reader Wikisite](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Data-Reader-Class)
-* A Data Writer Class
+* A Data Writer Class [Link to Reader Wikisite](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Data-Writer-Class)
 * A Altitude Controller Class
