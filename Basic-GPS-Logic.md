@@ -8,6 +8,6 @@ The GPS Logic will be split up into several Components, a Target-Reader (interfa
 
 The Direction Logic consists of: 
 * GPS Direction Logic
-* A Data Reader Class
+* A Data Reader Class[Link to Reader Wikisite](https://github.com/SchuhFiedel/INN_Postdrone/wiki/Data-Reader-Class)https://github.com/SchuhFiedel/INN_Postdrone/wiki/Data-Reader-Class
 * A Data Writer Class
 * A Altitude Controller Class
