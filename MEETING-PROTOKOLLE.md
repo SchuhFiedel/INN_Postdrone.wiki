@@ -22,7 +22,7 @@
 * To Be Continued
 
 ## Zeitplan Milestones
-*TO Be COntinued
+* TO Be COntinued
 
 ## Nächstes Meeting: 
 12.10.2021 um 15:30
