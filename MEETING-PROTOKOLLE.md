@@ -21,7 +21,7 @@
 ## Funktionalitäten die Wir einbauen
 * To Be Continued
 
-#Zeitplan(Milestones?)
+#Zeitplan Milestones?
 *TO Be COntinued
 
 ## Nächstes Meeting: 
