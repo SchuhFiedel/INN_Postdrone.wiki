@@ -10,6 +10,39 @@
         Robert Stickler   - if19b098 - RobertStickler
 
 
+## Ziele für das Semester:
+* Jetson steuert die Drohne
+* Objection Detection [collition detection]
+* Automatisierte Steuerung
+
+## Alternative für Jetson Nano
+* https://up-board.org/ => soll einfacher sein als Jetson Nano
+
+## Funktionalitäten die Wir einbauen
+* To Be Continued
+
+#Zeitplan(Milestones?)
+*TO Be COntinued
+
+## Nächstes Meeting: 
+12.10.2021 um 15:30
+
+
+***
+***
+***
+# Letztes Semester
+# Meeting am 16.06.2021
+
+## Anwesend:
+        Alexander Mense
+        Dominik Payha     - if19b076 - Dominopl
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 - SchuhFiedel
+        Robert Stickler   - if19b098 - RobertStickler
+
+
 ## Aufgabengebiete:
 * Drohne Konfigurieren
 * Jetson Mavlink Steuerung
