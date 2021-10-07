@@ -16,7 +16,7 @@
 * Automatisierte Steuerung
 
 ## Alternative für Jetson Nano
-* https://up-board.org/ => soll einfacher sein als Jetson Nano
+* https://up-board.org/  soll einfacher sein als Jetson Nano
 
 ## Funktionalitäten die Wir einbauen
 * To Be Continued
