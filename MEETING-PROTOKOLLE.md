@@ -27,7 +27,7 @@
 * 6. Drohnenflug automatisieren
 
 ## Zeitplan Milestones
-* 1. DOMI??????????? 
+* 1. 20.01.2022
 * 2. -> benötigen 3D Drucker
 * 3. 10.01.2022
 * 4. 21.10.2021
