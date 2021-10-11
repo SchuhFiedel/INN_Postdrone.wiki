@@ -1,5 +1,5 @@
 
-# Meeting am 16.06.2021
+# Meeting am 05.10.2021
 
 ## Anwesend:
         Alexander Mense
@@ -19,10 +19,20 @@
 * https://up-board.org/  soll einfacher sein als Jetson Nano
 
 ## Funktionalitäten die Wir einbauen
-* To Be Continued
+* 1. Object Detection
+* 2. Eingreifschutz bei Rotoren
+* 3. Drohne mittels MavLink ansteuern
+* 4. Reparaturen des letzten Absturzes beheben
+* 5. Drohnenflug stabilisieren
+* 6. Drohnenflug automatisieren
 
 ## Zeitplan Milestones
-* TO Be COntinued
+* 1. DOMI??????????? 3.3.2021
+* 2. -> benötigen 3D Drucker
+* 3. 10.01.2022
+* 4. 21.10.2021
+* 5. 28.11.2021
+* 6. 12.12.2021
 
 ## Nächstes Meeting: 
 12.10.2021 um 15:30
