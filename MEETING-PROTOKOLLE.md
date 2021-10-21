@@ -19,12 +19,12 @@
 * https://up-board.org/  soll einfacher sein als Jetson Nano
 
 ## Funktionalitäten die Wir einbauen
-* 1. Object Detection
-* 2. Eingreifschutz bei Rotoren
-* 3. Drohne mittels MavLink ansteuern
-* 4. Reparaturen des letzten Absturzes beheben
-* 5. Drohnenflug stabilisieren
-* 6. Drohnenflug automatisieren
+* 1. Object Detection - Allgemeine Gegenstände (wie Autos, Menschen, Bäume, Gebäude) des Straßenverkehres sollen erkannt werden 
+* 2. Eingreifschutz bei Rotoren - ein Käfig wird um die Rotoren angebracht, um unabsichtliche Berührungen zu vermeiden
+* 3. Drohne mittels MavLink oder DrohneKit ansteuern - Drohne wird über einen seriellen Port mit dem Jetson Nano GPIO Pins verbunden und es sollen Daten in beide Richtungen übertragen werden können
+* 4. Reparaturen des letzten Absturzes beheben 
+* 5. Drohnenflug stabilisieren - Drohne soll gerade nach oben fliegen können, derzeit ist sie nicht ausbalanciert (ev. Einstellungen ändern)
+* 6. Drohnenflug automatisieren - Drohne soll zwischen vordefinierten Start und Endpunkten selbstständig fliegen können und dabei Hindernissen ausweichen
 
 ## Zeitplan Milestones
 * 1. 20.01.2022
