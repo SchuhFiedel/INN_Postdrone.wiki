@@ -1,4 +1,28 @@
 
+# Meeting am 25.10.2021
+
+## Anwesend:
+        Alexander Mense
+        Dominik Payha     - if19b076 - Dominopl
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 - SchuhFiedel
+        Robert Stickler   - if19b098 - RobertStickler
+
+
+## Projekt Management
+* Arbeitspakete verkleinern
+* Arbeitspakete zuweisen
+
+## Arbeit
+* Abholen: UpBoard + Lidar => bei Mense melden, ob man Mittwoch Abend oder Donnerstag abholen kann
+* Sinnahftigkeit des Upboards (hat es AI Netze die wir benötigen, Mavlink Protokoll Support, Passt die Kamera)
+
+## Nächstes Meeting: 
+05.11.2021 um 11:15
+
+
+***
 # Meeting am 05.10.2021
 
 ## Anwesend:
