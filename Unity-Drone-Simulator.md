@@ -3,3 +3,4 @@
 - Versuch2: https://github.com/Siliconifier/Python-Unity-Socket-Communication ERFOLGREICH
 
 Es wurde ein Server in Python erstellt welcher einem Socket in Unity die GPS-Navigations Daten sendet. Diese werden in Unity erfolgreich eingelesen.
+
