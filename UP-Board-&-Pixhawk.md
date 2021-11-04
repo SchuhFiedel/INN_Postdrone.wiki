@@ -3,5 +3,5 @@
 - https://up-board.org/up-squared-pro/
 
 ## Connect Up Board with Pixhawk
-- https://www.intel.com/content/dam/support/us/en/documents/boardsandkits/aero/apu-161110-pixhawk-flight-guide.pdf
-- https://docs.px4.io/master/en/companion_computer/pixhawk_companion.html
+- Intel Aero Compute Board connection with Pixhawk - https://www.intel.com/content/dam/support/us/en/documents/boardsandkits/aero/apu-161110-pixhawk-flight-guide.pdf
+- Pixhawk4 guid to connect Companion Computer - https://docs.px4.io/master/en/companion_computer/pixhawk_companion.html
