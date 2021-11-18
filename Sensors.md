@@ -8,3 +8,10 @@ MakerHawk Obstacle Avoidance Sensor Lidar Detector SJ-PM-TFmini-S A00
 * Default Communication Protocol: UART, BaudRate: 115200, DataBit: 8, StopBit: 1, ParityCheck: None
 * Other Communication Protocol: I2C, MaxTransRate: 400kbps, Master/Slave: Slave, Address: 0x10, AddrRange: 0x01~0x7F
 
+Infrared/Optic Distance Sensor Waveshare VL53L1x ToF
+* Documentation https://www.waveshare.com/wiki/VL53L1X_Distance_Sensor
+* PinOut: VCC (3.3/5V power), GND (Ground), SDA (I2C data pin), SCL (I2C Clock Pin), SHUT (shutdown controll IO Pin), INT (Interrupt output IO pin)
+* Default Communication Protocol: I2C
+* Other Communication Protocol: I/Os
+* 3.3V/5V
+
