@@ -5,6 +5,6 @@ Elegoo Ultrasonic Distance Sensor HC-SR04
 MakerHawk Obstacle Avoidance Sensor Lidar Detector
 * Documentation https://drive.google.com/drive/folders/1WhRAc1DTncZI5LNxJ2Zs_YsqsWrDiMuB
 * PinOut: GND (Ground), +5V (Power 5V), RXD/SDA (Receiving/Data), TXD/SCL (Transmitting/Clock)
-* Communication Protocol: UART, BaudRate: 115200, DataBit: 8, StopBit: 1, ParityCheck: None
-* Communication Protocol: I2C, MaxTransRate: 400kbps, Master/Slave: Slave, Address: 0x10, AddrRange: 0x01~0x7F
+* Default Communication Protocol: UART, BaudRate: 115200, DataBit: 8, StopBit: 1, ParityCheck: None
+* Other Communication Protocol: I2C, MaxTransRate: 400kbps, Master/Slave: Slave, Address: 0x10, AddrRange: 0x01~0x7F
 
