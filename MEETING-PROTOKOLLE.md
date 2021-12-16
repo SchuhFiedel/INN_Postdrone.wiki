@@ -1,4 +1,58 @@
 
+# Meeting am 17.12.2021
+
+## Anwesend:
+        Alexander Mense
+        Dominik Payha     - if19b076 - Dominopl
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 - SchuhFiedel
+        Robert Stickler   - if19b098 - RobertStickler
+
+## Arbeit
+* Arbeitspakete abarbeiten
+
+## Nächstes Meeting: 
+07.01.2022 um 11:15
+
+
+***
+# Meeting am 03.12.2021
+
+## Anwesend:
+        Alexander Mense
+        Dominik Payha     - if19b076 - Dominopl
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 - SchuhFiedel
+        Robert Stickler   - if19b098 - RobertStickler
+
+## Arbeit
+* Arbeitspakete abarbeiten
+
+## Nächstes Meeting: 
+17.12.2021 um 11:15
+
+
+***
+# Meeting am 19.11.2021
+
+## Anwesend:
+        Alexander Mense
+        Dominik Payha     - if19b076 - Dominopl
+        Rene Sorger       - if19b097 - rene12188
+        Raphael Steindl   - if19b150 - Raphiiee
+        Maximiliano Zulli - if19b183 - SchuhFiedel
+        Robert Stickler   - if19b098 - RobertStickler
+
+## Arbeit
+* Arbeitspakete abarbeiten
+
+## Nächstes Meeting: 
+03.12.2021 um 11:15
+
+
+***
 # Meeting am 05.11.2021
 
 ## Anwesend:
