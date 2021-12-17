@@ -1,13 +1,3 @@
-https://github.com/Kitware/LidarView
-	LidarView performs real-time reception, recording, visualization and processing of 3D LiDAR data.
-	LidarView's open source codebase developed by Kitware is used to display live LiDAR data from Velodyne, Ouster, Opsys, Lumotive, RoboSense,    Hesai, LeiShen LS Lidar, and more.
-
-https://github.com/peiyunh/opcseg
-	For segmenting LiDAR point clouds, if we score a segmentation by the worst objectness score among its individual segments,
-	there is an algorithm that efficiently finds the optimal worst-case segmentation among an exponentially large number of candidate segmentations.
-	The proposed algorithm takes a pre-processed LIDAR point cloud (top - with background removed) and produces a class-agnostic instance-level segmentation over
-	all foreground points (bottom). We use a different color for each segment and plot an extruded polygon to show the spatial extent.
-
 https://github.com/szenergy/awesome-lidar
 	LIDAR is a remote sensing sensor that uses laser light to measure the surroundings in ~cm accuracy.
 	The sensory data is usually referred as point cloud which means set of data points in 3D or 2D.
