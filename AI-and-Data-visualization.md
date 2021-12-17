@@ -1,6 +1,6 @@
 Aus der Recherche haben sich zwei vielversprechende Anleitungen herauskristallisiert.
 
-1. https://github.com/mileyan/pseudo_lidar
+1.https://github.com/mileyan/pseudo_lidar
 Hier wird eine klare Anleitung geben wie man sich das KITTI Dataset herunterlädt. Wie man das Stereo Model trainiert.
 Jedoch ist der große Vorteil, dass sie ein bereits vortrainiertes Model namens AVOD zur Verfügung stellen. Damit erspart man sich die 
 Zeit, um ein Model nochmals von Grund auf selbst zu trainieren. Man muss dazu sagen, dass es sich hierbei um ein 3D Objekt Detektion Model handelt.
