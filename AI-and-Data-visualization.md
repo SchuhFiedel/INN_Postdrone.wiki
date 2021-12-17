@@ -9,6 +9,5 @@ Zeit, um die Model selbst zu trainieren. Man muss dazu sagen, dass es sich bei b
 Hierbei handelt es sich um ein Model basierend auf dem YOLOv4 Model um Objekte zu erkennen. Auch hier wird ein gute Installationsanleitung gegeben.
 Auch hier wird zu Beginn das KITTI Dataset benötigt. In dieser Anleitung wird auch die Möglichkeit geboten, sich das bereits trainierte Model zu installieren. Weites wird auch beschrieben, wie man das Model parallel von verschiedenen Maschinen aus trainieren kann.
 
-Im Grunde muss jetzt evaluiert werden -mit den Lidar-Daten von uns-, welches Model eine bessere Genauigkeit besitzt, da es sich beim AVOD und YOLOv4 um
-zwei vielversprechende Kandidaten handelt. Beide erkennen 3D Objekte und verwenden dasselbe Datenset zum Trainieren bzw. wurden damit trainiert. 
+Im Grunde muss jetzt evaluiert werden -mit den Lidar-Daten von uns-, welches Model eine bessere Genauigkeit besitzt. Da es sich bei AVOD,Frustum-PointNets und YOLOv4 um vielversprechende Kandidaten handelt. Alle erkennen 3D Objekte und verwenden dasselbe Datenset zum Trainieren bzw. wurden damit trainiert. 
 
