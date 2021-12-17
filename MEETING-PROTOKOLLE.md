@@ -11,9 +11,12 @@
 
 ## Arbeit
 * Arbeitspakete abarbeiten
+* ROS Pixhawk
+* Sensoren Ansprechen
+* Dokumentation Komplementieren
 
 ## Nächstes Meeting: 
-07.01.2022 um 11:15
+07.01.2022 um 13:00
 
 
 ***
